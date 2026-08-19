@@ -6,6 +6,11 @@ on:
       - gpt/cwv-runner-20260819
     paths:
       - .github/workflows/cwv-runner.yml
+  pull_request:
+    branches:
+      - master
+    paths:
+      - .github/workflows/cwv-runner.yml
 
 permissions:
   contents: write
